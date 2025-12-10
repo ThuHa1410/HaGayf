@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" modified="2025-12-10T19:15:00.000Z" agent="Mozilla/5.0" etag="1234567890" version="21.0.0" type="device">
+  <diagram id="hagayf_usecase" name="HaGayf Use Case Diagram">
+    <mxGraphModel dx="1920" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- System Boundary -->
+        <mxCell id="system_boundary" value="Federated Health Monitoring System" style="shape=rectangle;html=1;verticalAlign=middle;horizontalAlign=middle;rounded=1;arcSize=50;strokeWidth=3;fontSize=16;fontStyle=1;dashed=0;fillColor=none;strokeColor=#667eea;" vertex="1" parent="1">
+          <mxGeometry x="300" y="50" width="800" height="900" as="geometry"/>
+        </mxCell>
+        
+        <!-- Actors -->
+        <!-- User (Patient) -->
+        <mxCell id="user_patient" value="👤 Patient/User" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=14;fontStyle=1;fillColor=#667eea;strokeColor=#667eea;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="150" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Doctor/Medical Staff -->
+        <mxCell id="doctor" value="👨‍⚕️ Doctor/Medical\nStaff" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=14;fontStyle=1;fillColor=#667eea;strokeColor=#667eea;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="500" width="150" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- System Administrator -->
+        <mxCell id="admin" value="🔧 System\nAdministrator" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=14;fontStyle=1;fillColor=#667eea;strokeColor=#667eea;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="750" width="150" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Use Cases -->
+        
+        <!-- 1. Monitor Heart Rate -->
+        <mxCell id="uc1" value="Monitor Heart Rate&#xa;in Real-time" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="100" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 2. View ECG Chart -->
+        <mxCell id="uc2" value="View ECG Chart&#xa;&amp; Waveforms" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="100" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 3. Receive Alerts -->
+        <mxCell id="uc3" value="Receive Critical&#xa;Health Alerts" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#ff1744;strokeColor=#ff1744;fontColor=#fff;" vertex="1" parent="1">
+          <mxGeometry x="800" y="100" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 4. Manual Input -->
+        <mxCell id="uc4" value="Input Heart Rate&#xa;Manually" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="250" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 5. Continuous Monitoring -->
+        <mxCell id="uc5" value="Enable Continuous&#xa;Stream Monitoring" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="250" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 6. View Health Report -->
+        <mxCell id="uc6" value="Generate&#xa;Health Report" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#ffd600;strokeColor=#ffd600;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="800" y="250" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 7. Export Data -->
+        <mxCell id="uc7" value="Export ECG Data&#xa;(CSV)" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="400" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 8. AI Diagnosis -->
+        <mxCell id="uc8" value="Get AI-Powered&#xa;Diagnosis" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00e676;strokeColor=#00e676;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="400" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 9. View Health History -->
+        <mxCell id="uc9" value="View Historical&#xa;Health Data" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#00d4ff;strokeColor=#00d4ff;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="800" y="400" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 10. View Patient Records -->
+        <mxCell id="uc10" value="View Patient&#xa;Health Records" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4fc3f7;strokeColor=#4fc3f7;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="550" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 11. Send Recommendations -->
+        <mxCell id="uc11" value="Send Treatment&#xa;Recommendations" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4fc3f7;strokeColor=#4fc3f7;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="600" y="550" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 12. Review Critical Cases -->
+        <mxCell id="uc12" value="Review &amp; Escalate&#xa;Critical Cases" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#ff1744;strokeColor=#ff1744;fontColor=#fff;" vertex="1" parent="1">
+          <mxGeometry x="800" y="550" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 13. Run FL Simulation -->
+        <mxCell id="uc13" value="Run Federated&#xa;Learning Model" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#764ba2;strokeColor=#764ba2;fontColor=#fff;" vertex="1" parent="1">
+          <mxGeometry x="400" y="700" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 14. Update ML Model -->
+        <mxCell id="uc14" value="Update Global&#xa;ML Model" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#764ba2;strokeColor=#764ba2;fontColor=#fff;" vertex="1" parent="1">
+          <mxGeometry x="600" y="700" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- 15. Monitor System Health -->
+        <mxCell id="uc15" value="Monitor System&#xa;Performance" style="shape=ellipse;html=1;verticalAlign=middle;horizontalAlign=middle;fontSize=12;fontStyle=1;fillColor=#4fc3f7;strokeColor=#4fc3f7;fontColor=#000;" vertex="1" parent="1">
+          <mxGeometry x="800" y="700" width="140" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Associations/Connections -->
+        
+        <!-- Patient to Use Cases -->
+        <mxCell id="conn1" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn2" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn3" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn4" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn5" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn6" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn7" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn8" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn9" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;targetPerimeterSpacing=0;" edge="1" parent="1" source="user_patient" target="uc9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Doctor to Use Cases -->
+        <mxCell id="conn10" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;targetPerimeterSpacing=0;" edge="1" parent="1" source="doctor" target="uc10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn11" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;targetPerimeterSpacing=0;" edge="1" parent="1" source="doctor" target="uc11">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn12" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;targetPerimeterSpacing=0;" edge="1" parent="1" source="doctor" target="uc12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Admin to Use Cases -->
+        <mxCell id="conn13" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.3;targetPerimeterSpacing=0;" edge="1" parent="1" source="admin" target="uc13">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn14" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;targetPerimeterSpacing=0;" edge="1" parent="1" source="admin" target="uc14">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="conn15" value="" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.7;targetPerimeterSpacing=0;" edge="1" parent="1" source="admin" target="uc15">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Include Relationships -->
+        <!-- UC3 includes UC1 -->
+        <mxCell id="inc1" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;dashed=1;html=1;endFill=0;fontSize=11;" edge="1" parent="1" source="uc3" target="uc1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="170" as="sourcePoint"/>
+            <mxPoint x="540" y="170" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- UC6 includes UC2, UC8, UC9 -->
+        <mxCell id="inc2" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;dashed=1;html=1;endFill=0;fontSize=11;" edge="1" parent="1" source="uc6" target="uc2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="280" as="sourcePoint"/>
+            <mxPoint x="680" y="190" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- UC14 includes UC13 -->
+        <mxCell id="inc3" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;dashed=1;html=1;endFill=0;fontSize=11;" edge="1" parent="1" source="uc14" target="uc13">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="700" as="sourcePoint"/>
+            <mxPoint x="540" y="790" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Extend Relationships -->
+        <!-- UC8 extends UC1 -->
+        <mxCell id="ext1" value="&lt;&lt;extend&gt;&gt;" style="endArrow=open;dashed=1;html=1;endFill=0;fontSize=11;strokeColor=#ff9800;" edge="1" parent="1" source="uc8" target="uc1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="450" as="sourcePoint"/>
+            <mxPoint x="470" y="190" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Legend -->
+        <mxCell id="legend_title" value="Legend" style="text;html=1;align=left;verticalAlign=top;spacingTop=4;spacingLeft=4;spacingRight=4;spacingBottom=4;rotatable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="50" width="100" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend1" value="👤 Actors (External users)" style="text;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="80" width="200" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend2" value="🎯 Use Cases (System functions)" style="text;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="110" width="200" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend3" value="─── Include: UC must call other UC" style="text;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="140" width="200" height="30" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="legend4" value="─ ─ Extend: UC may call other UC" style="text;html=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="170" width="200" height="30" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
